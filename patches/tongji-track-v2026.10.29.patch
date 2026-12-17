@@ -1,0 +1,441 @@
+diff --git a/rea-analysis/map/campus-data.json b/rea-analysis/map/campus-data.json
+index 32ef30caefe52017f91149f2985c466e7b8756a6..96c3cba9871ef1206c4d0a761674cb0ff81cb9d9 100644
+--- a/rea-analysis/map/campus-data.json
++++ b/rea-analysis/map/campus-data.json
+@@ -554,6 +554,86 @@
+               114.4098937,
+               30.5112932
+             ]
++          ]
++        ]
++      }
++    },
++    {
++      "type": "Feature",
++      "properties": {
++        "id": "hust_tongji",
++        "label": "华中科技大学同济医学院",
++        "campus_id": "tongji",
++        "kind": "校区",
++        "longitude": 114.2547557,
++        "latitude": 30.5853779,
++        "source": "https://www.openstreetmap.org/way/132730573",
++        "note": "选择同济医学院操场可查看跑道。",
++        "selectable": false,
++        "aliases": [
++          "同济",
++          "同济校区",
++          "同济医学院",
++          "同济医学院校区",
++          "同济医科大学",
++          "tjmu",
++          "tongji"
++        ],
++        "address": "华中科技大学 · 同济医学院校区",
++        "bounds": [
++          [30.5822588, 114.2502755],
++          [30.588497, 114.2592359]
++        ]
++      },
++      "geometry": {
++        "type": "Point",
++        "coordinates": [114.2547557, 30.5853779]
++      }
++    },
++    {
++      "type": "Feature",
++      "properties": {
++        "id": "hust_tongji_ground",
++        "label": "同济医学院操场",
++        "campus_id": "tongji",
++        "kind": "操场",
++        "longitude": 114.2557603,
++        "latitude": 30.5860064,
++        "source": "https://www.openstreetmap.org/way/772915884",
++        "note": "轮廓标出足球场内场。外围跑道按卫星影像估绘，圈长仅供参考。",
++        "selectable": true,
++        "aliases": [
++          "同济操场",
++          "同济校区操场",
++          "同济医学院校区操场",
++          "医学院操场",
++          "同济田径场",
++          "同济校区田径场",
++          "同济医学院田径场",
++          "同济医学院校区田径场",
++          "同济运动场",
++          "同济校区运动场",
++          "同济医学院运动场",
++          "同济医学院校区运动场",
++          "同济跑道",
++          "同济医学院跑道",
++          "同济医学院足球场"
++        ],
++        "address": "华中科技大学 · 同济医学院校区",
++        "bounds": [
++          [30.5854874, 114.2551123],
++          [30.5865254, 114.2564083]
++        ]
++      },
++      "geometry": {
++        "type": "Polygon",
++        "coordinates": [
++          [
++            [114.2551123, 30.5859793],
++            [114.2555206, 30.5854874],
++            [114.2564083, 30.5860335],
++            [114.256, 30.5865254],
++            [114.2551123, 30.5859793]
+           ]
+         ]
+       }
+@@ -738,6 +818,64 @@
+           114.4104992
+         ]
+       ]
++    },
++    {
++      "id": "hust_tongji",
++      "label": "华中科技大学同济医学院",
++      "campus_id": "tongji",
++      "kind": "校区",
++      "longitude": 114.2547557,
++      "latitude": 30.5853779,
++      "source": "https://www.openstreetmap.org/way/132730573",
++      "note": "选择同济医学院操场可查看跑道。",
++      "selectable": false,
++      "aliases": [
++        "同济",
++        "同济校区",
++        "同济医学院",
++        "同济医学院校区",
++        "同济医科大学",
++        "tjmu",
++        "tongji"
++      ],
++      "address": "华中科技大学 · 同济医学院校区",
++      "bounds": [
++        [30.5822588, 114.2502755],
++        [30.588497, 114.2592359]
++      ]
++    },
++    {
++      "id": "hust_tongji_ground",
++      "label": "同济医学院操场",
++      "campus_id": "tongji",
++      "kind": "操场",
++      "longitude": 114.2557603,
++      "latitude": 30.5860064,
++      "source": "https://www.openstreetmap.org/way/772915884",
++      "note": "轮廓标出足球场内场。外围跑道按卫星影像估绘，圈长仅供参考。",
++      "selectable": true,
++      "aliases": [
++        "同济操场",
++        "同济校区操场",
++        "同济医学院校区操场",
++        "医学院操场",
++        "同济田径场",
++        "同济校区田径场",
++        "同济医学院田径场",
++        "同济医学院校区田径场",
++        "同济运动场",
++        "同济校区运动场",
++        "同济医学院运动场",
++        "同济医学院校区运动场",
++        "同济跑道",
++        "同济医学院跑道",
++        "同济医学院足球场"
++      ],
++      "address": "华中科技大学 · 同济医学院校区",
++      "bounds": [
++        [30.5854874, 114.2551123],
++        [30.5865254, 114.2564083]
++      ]
+     }
+   ],
+   "generated_at_utc": "2026-10-27T07:38:58.536558+00:00",
+diff --git a/rea-analysis/map/track-routes.json b/rea-analysis/map/track-routes.json
+index b7c3712379f91ebf651322a098dcd0d14ef92504..4542c09b5aa227b509612be1b664f54488f1f99e 100644
+--- a/rea-analysis/map/track-routes.json
++++ b/rea-analysis/map/track-routes.json
+@@ -988,6 +988,83 @@
+       "source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
+       "method": "Satellite interpreted running lane; approximate, not surveyed",
+       "note": "按所选操场的闭合跑道绕圈；地图参考线存在测绘误差，长度按几何计算。"
++    },
++    {
++      "ground_id": "hust_tongji_ground",
++      "label": "同济医学院操场",
++      "closed": true,
++      "points": [
++        [30.5864811, 114.255881],
++        [30.5864997, 114.2559146],
++        [30.5865154, 114.2559503],
++        [30.5865281, 114.2559875],
++        [30.5865375, 114.256026],
++        [30.5865436, 114.2560654],
++        [30.5865464, 114.2561054],
++        [30.5865458, 114.2561454],
++        [30.5865418, 114.2561852],
++        [30.5865345, 114.2562243],
++        [30.5865239, 114.2562624],
++        [30.5865101, 114.2562991],
++        [30.5864933, 114.2563341],
++        [30.5864737, 114.256367],
++        [30.5864514, 114.2563975],
++        [30.5864266, 114.2564253],
++        [30.5863995, 114.2564501],
++        [30.5863705, 114.2564718],
++        [30.5863399, 114.25649],
++        [30.5863078, 114.2565047],
++        [30.5862746, 114.2565156],
++        [30.5862407, 114.2565228],
++        [30.5862063, 114.256526],
++        [30.5861719, 114.2565253],
++        [30.5861376, 114.2565206],
++        [30.586104, 114.2565121],
++        [30.5860712, 114.2564998],
++        [30.5860396, 114.2564839],
++        [30.5860094, 114.2564644],
++        [30.5859811, 114.2564415],
++        [30.5859549, 114.2564156],
++        [30.5859309, 114.2563868],
++        [30.5859095, 114.2563554],
++        [30.5854689, 114.2556392],
++        [30.5854503, 114.2556055],
++        [30.5854346, 114.2555699],
++        [30.585422, 114.2555326],
++        [30.5854125, 114.2554941],
++        [30.5854064, 114.2554547],
++        [30.5854036, 114.2554148],
++        [30.5854042, 114.2553747],
++        [30.5854082, 114.255335],
++        [30.5854156, 114.2552958],
++        [30.5854261, 114.2552577],
++        [30.5854399, 114.255221],
++        [30.5854567, 114.255186],
++        [30.5854763, 114.2551532],
++        [30.5854987, 114.2551227],
++        [30.5855235, 114.2550948],
++        [30.5855505, 114.25507],
++        [30.5855795, 114.2550483],
++        [30.5856102, 114.2550301],
++        [30.5856422, 114.2550154],
++        [30.5856754, 114.2550045],
++        [30.5857093, 114.2549974],
++        [30.5857437, 114.2549941],
++        [30.5857781, 114.2549949],
++        [30.5858124, 114.2549995],
++        [30.5858461, 114.255008],
++        [30.5858789, 114.2550203],
++        [30.5859105, 114.2550363],
++        [30.5859406, 114.2550558],
++        [30.5859689, 114.2550786],
++        [30.5859951, 114.2551045],
++        [30.5860191, 114.2551333],
++        [30.5860405, 114.2551647],
++        [30.5864811, 114.255881]
++      ],
++      "source": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer",
++      "method": "Approximate oval fitted to the two straights and bends in Esri World Imagery (WGS84).",
++      "note": "同济医学院操场外围跑道按影像估绘，参考圈长按折线计算。"
+     }
+   ]
+ }
+\ No newline at end of file
+diff --git a/rea-analysis/map/console.html b/rea-analysis/map/console.html
+index cf0b32afbd5b9008f6cd960bf6b6a083e6de9089..f8dcab8acda0a496b0db7c749ccda0960e729fd6 100644
+--- a/rea-analysis/map/console.html
++++ b/rea-analysis/map/console.html
+@@ -21,6 +21,7 @@
+     <section class="panel console-view" data-console-view="run">
+       <div class="field-shortcuts"><span class="subtle">操场一键切换 · 定位与环线同步</span><div>
+         <button type="button" data-field="hust_center_ground">中操场</button><button type="button" data-field="hust_west_football">西操场</button><button type="button" data-field="hust_east_ground">东操场</button><button type="button" data-field="hust_cyber_ground">网安基地田径场</button>
++        <button type="button" data-field="hust_tongji_ground">同济医学院操场</button>
+       </div></div>
+       <details id="runPanel" open><summary>闭合跑道与配速设置</summary>
+         <p id="routeStatus" class="subtle">先选择一个操场。</p>
+@@ -38,7 +39,8 @@
+     <section class="search-panel panel console-view" data-console-view="location" hidden>
+       <h2>搜索或点选武汉地点</h2>
+       <form id="searchForm" class="search-row"><input id="searchInput" aria-label="搜索武汉地点" placeholder="学校、学院、操场或街道…" maxlength="100" autocomplete="off"><button id="searchButton" type="submit">搜索</button></form>
+-      <div class="quick-places"><button type="button" data-query="华中科技大学">华中科技大学</button><button type="button" data-query="网络空间安全学院">网安学院</button><button type="button" data-query="主校区操场">主校区操场</button><button type="button" data-query="网安校区操场">网安校区操场</button></div>
++      <div class="quick-places"><button type="button" data-query="华中科技大学">华中科技大学</button><button type="button" data-query="网络空间安全学院">网安学院</button><button type="button" data-query="主校区操场">主校区操场</button><button type="button" data-query="网安校区操场">网安校区操场</button>
++        <button type="button" data-query="同济医学院操场">同济医学院操场</button></div>
+       <div class="basemap-buttons"><button id="streetButton" type="button" aria-pressed="true">街道地图</button><button id="satelliteButton" type="button" aria-pressed="false">卫星影像</button></div>
+       <p id="searchStatus" class="subtle" role="status">选择搜索结果或在地图上点选。</p><div id="results" role="listbox" aria-label="搜索结果"></div>
+       <section id="selectionCard" class="selection-panel" aria-label="选定地点" hidden><h2 id="selectionName"></h2><p id="selectionAddress" class="subtle"></p><p id="selectionNote" class="subtle"></p><button id="applyButton" type="button">将定位设到这里</button><p id="applyStatus" class="subtle" role="status"></p></section>
+diff --git a/rea-analysis/map/index.html b/rea-analysis/map/index.html
+index cf0b32afbd5b9008f6cd960bf6b6a083e6de9089..f8dcab8acda0a496b0db7c749ccda0960e729fd6 100644
+--- a/rea-analysis/map/index.html
++++ b/rea-analysis/map/index.html
+@@ -21,6 +21,7 @@
+     <section class="panel console-view" data-console-view="run">
+       <div class="field-shortcuts"><span class="subtle">操场一键切换 · 定位与环线同步</span><div>
+         <button type="button" data-field="hust_center_ground">中操场</button><button type="button" data-field="hust_west_football">西操场</button><button type="button" data-field="hust_east_ground">东操场</button><button type="button" data-field="hust_cyber_ground">网安基地田径场</button>
++        <button type="button" data-field="hust_tongji_ground">同济医学院操场</button>
+       </div></div>
+       <details id="runPanel" open><summary>闭合跑道与配速设置</summary>
+         <p id="routeStatus" class="subtle">先选择一个操场。</p>
+@@ -38,7 +39,8 @@
+     <section class="search-panel panel console-view" data-console-view="location" hidden>
+       <h2>搜索或点选武汉地点</h2>
+       <form id="searchForm" class="search-row"><input id="searchInput" aria-label="搜索武汉地点" placeholder="学校、学院、操场或街道…" maxlength="100" autocomplete="off"><button id="searchButton" type="submit">搜索</button></form>
+-      <div class="quick-places"><button type="button" data-query="华中科技大学">华中科技大学</button><button type="button" data-query="网络空间安全学院">网安学院</button><button type="button" data-query="主校区操场">主校区操场</button><button type="button" data-query="网安校区操场">网安校区操场</button></div>
++      <div class="quick-places"><button type="button" data-query="华中科技大学">华中科技大学</button><button type="button" data-query="网络空间安全学院">网安学院</button><button type="button" data-query="主校区操场">主校区操场</button><button type="button" data-query="网安校区操场">网安校区操场</button>
++        <button type="button" data-query="同济医学院操场">同济医学院操场</button></div>
+       <div class="basemap-buttons"><button id="streetButton" type="button" aria-pressed="true">街道地图</button><button id="satelliteButton" type="button" aria-pressed="false">卫星影像</button></div>
+       <p id="searchStatus" class="subtle" role="status">选择搜索结果或在地图上点选。</p><div id="results" role="listbox" aria-label="搜索结果"></div>
+       <section id="selectionCard" class="selection-panel" aria-label="选定地点" hidden><h2 id="selectionName"></h2><p id="selectionAddress" class="subtle"></p><p id="selectionNote" class="subtle"></p><button id="applyButton" type="button">将定位设到这里</button><p id="applyStatus" class="subtle" role="status"></p></section>
+diff --git a/rea-analysis/map/console.css b/rea-analysis/map/console.css
+index 3d3233bc3180b9941fad49d2fe02dbeb386d3f9d..49285948e1d7ce15b30601241f3e8fddd6d9c47b 100644
+--- a/rea-analysis/map/console.css
++++ b/rea-analysis/map/console.css
+@@ -4,7 +4,10 @@
+ #controlConsole label{display:block;font-size:12px;color:#596e7e;margin:12px 0 7px}#controlConsole select,#controlConsole input{width:100%;font-size:13px;padding:10px}#controlConsole .device-panel>label:first-child{margin-top:0}
+ .console-tools{display:flex;justify-content:space-between;gap:10px}.console-tools .text-button{font-size:11px}#controlConsole .device-state{margin-top:16px}#controlConsole .subtle{font-size:11px;line-height:1.6;margin-top:8px}
+ .console-tabs{display:flex;padding:10px 16px 0;gap:7px;background:#f8faf9}.console-tabs button{flex:1;font-size:12px;padding:10px 5px;background:transparent;color:#668073}.console-tabs button[aria-pressed=true]{background:#176d60;color:#fff}
+-#controlConsole .field-shortcuts{margin:0;padding:0;border:0}#controlConsole .field-shortcuts>div{display:grid;grid-template-columns:1fr 1fr}.setting-row{display:grid;grid-template-columns:1.35fr 1fr;gap:10px;align-items:end}.setting-row>div{min-width:0}
++#controlConsole .field-shortcuts{margin:0;padding:0;border:0}#controlConsole .field-shortcuts>div,#controlConsole .quick-places{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
++#controlConsole .field-shortcuts button,#controlConsole .quick-places button{grid-column:span 2}
++#controlConsole .field-shortcuts button:nth-child(n+4),#controlConsole .quick-places button:nth-child(-n+2){grid-column:span 3}
++.setting-row{display:grid;grid-template-columns:1.35fr 1fr;gap:10px;align-items:end}.setting-row>div{min-width:0}
+ #runPanel summary{font-size:12px}#runPanel select{margin:0}.run-actions button{font-size:12px}#controlConsole .run-stats{font-size:12px;line-height:1.8}
+ #controlConsole #selectionCard{position:static;width:auto;min-width:0;padding:16px 0 0;margin-top:16px;border-top:1px solid #e4ece7}#controlConsole h2{font-size:17px;margin-bottom:14px}#controlConsole .search-row{margin-top:14px}#controlConsole .search-row input{width:0}#controlConsole #results{max-height:270px}
+ .console-log{max-height:430px;overflow-y:auto;margin-top:14px}.console-log p{font-size:11px;line-height:1.8;margin:0;padding:8px 0;border-bottom:1px solid #edf2ef;color:#4e675b;white-space:pre-wrap;overflow-wrap:anywhere}#businessStats{white-space:pre-line}
+diff --git a/rea-analysis/wuhan_map.py b/rea-analysis/wuhan_map.py
+index e602ae2c54229630fa4c0f3746dae12fb7b6516c..ce1b7d2016623928f036994f94c54c14adf55739 100644
+--- a/rea-analysis/wuhan_map.py
++++ b/rea-analysis/wuhan_map.py
+@@ -109,13 +109,13 @@
+                         raise ValueError("请求格式无效")
+                     data = json.loads(self.rfile.read(size))
+                     route = urllib.parse.urlsplit(self.path).path
+-                    # 四个操场支持一键切换；定位与闭合环线同步，运行中的旧模拟先结束。
++                    # 操场支持一键切换；定位与闭合环线同步，运行中的旧模拟先结束。
+                     if route in ("/api/select", "/api/field"):
+                         field_route = None
+                         if route == "/api/field":
+                             field_route = next((r for r in owner.track_routes["routes"] if r["ground_id"] == data.get("ground_id")), None)
+                             if not field_route:
+-                                raise ValueError("请选择中操场、西操场、东操场或网安基地田径场")
++                                raise ValueError("请从操场列表中选择场地")
+                             template = next(p for p in owner.campus_data["places"] if p["id"] == field_route["ground_id"])
+                             lat, lon = field_route["points"][0]
+                             data = {**template, "latitude": lat, "longitude": lon}
+@@ -269,6 +269,18 @@
+         fields = [p for p in places if p["kind"] == "操场"]
+         if "南五" in term:
+             return [p for p in places if p["id"] == "hust_cse_main_office"]
++        # 先匹配完整的同济校区地名，避免“同济医院”等搜索落入华科的通用分支。
++        name = term
++        for prefix in ("华中科技大学", "华中大", "华科", "hust"):
++            if term.startswith(prefix):
++                name = term[len(prefix):]
++                break
++        tongji = [p for p in places if p["campus_id"] == "tongji"]
++        for place in tongji:
++            if name == place["label"] or name in place["aliases"]:
++                return tongji if place["kind"] == "校区" else [place]
++        if "同济" in name:
++            return None
+         cyber = any(s in term for s in ("网安", "网络安全", "网络空间安全", "cse"))
+         main = any(s in term for s in ("华中科技", "华中大", "华科", "hust", "主校区"))
+         sport = any(s in term for s in ("操场", "田径", "运动场", "跑道", "足球"))
+diff --git a/rea-analysis/map/map.js b/rea-analysis/map/map.js
+index a682d381e56965c7c57952a3fdbe3f406607c132..23331000d8392f76dbb7180d6ab4e0a9e51eec88 100644
+--- a/rea-analysis/map/map.js
++++ b/rea-analysis/map/map.js
+@@ -65,8 +65,12 @@
+   marker.bindTooltip(label, {direction:'top', offset:[0,-30]}).openTooltip();
+   if (point.kind==='操场'||point.campus_id==='cyber') basemap(true);
+   if (center) {
+-    if(point.kind==='校区'&&point.bounds)map.flyToBounds(point.bounds,{paddingTopLeft:[430,80],paddingBottomRight:[30,80],duration:.6});
+-    else if(selectedTrack())map.flyToBounds(L.latLngBounds(selectedTrack().points),{paddingTopLeft:[430,80],paddingBottomRight:[30,80],maxZoom:19,duration:.6});
++    const panel = $('controlConsole').getBoundingClientRect();
++    const padding = window.matchMedia('(max-width:580px)').matches
++      ? {paddingTopLeft:[16,32],paddingBottomRight:[16,innerHeight-panel.top+12]}
++      : {paddingTopLeft:[panel.right+20,80],paddingBottomRight:[30,80]};
++    if(point.kind==='校区'&&point.bounds)map.flyToBounds(point.bounds,{...padding,duration:.6});
++    else if(selectedTrack())map.flyToBounds(L.latLngBounds(selectedTrack().points),{...padding,maxZoom:19,duration:.6});
+     else map.flyTo([point.latitude,point.longitude],point.kind==='操场'?19:17,{duration:.6});
+   }
+   $('selectionCard').hidden = false;
+@@ -114,7 +118,7 @@
+ }
+ $('searchForm').addEventListener('submit',e=>{e.preventDefault(); search($('searchInput').value);});
+ document.querySelectorAll('[data-query]').forEach(button=>button.addEventListener('click',()=>search(button.dataset.query)));
+-// 四个场地一键切换：定位、地图和闭合跑道同步；后端先停止旧的模拟。
++// 场地一键切换：定位、地图和闭合跑道同步；后端先停止旧的模拟。
+ document.querySelectorAll('[data-field]').forEach(button=>button.addEventListener('click',async()=>{
+   button.disabled=true;
+   try{
+diff --git a/文件清单.json b/文件清单.json
+index 5d3494a3458116b5381b1ab16a5480080e399872..1376217cef9e59df4072aeedfa4f64f3466a35e7 100644
+--- a/文件清单.json
++++ b/文件清单.json
+@@ -2193,23 +2193,23 @@
+     },
+     {
+       "path": "rea-analysis/map/campus-data.json",
+-      "size": 18782,
+-      "sha256": "26686d8ac8530ccbff1a4ea35ffe7403fcc42942422fd005f3920e9eb61925a0"
++      "size": 23110,
++      "sha256": "48847af6f9cece0ccca5a8e1d87fcd3c54caf838733e96fcd20a2a9bd6009a4f"
+     },
+     {
+       "path": "rea-analysis/map/console.css",
+-      "size": 2975,
+-      "sha256": "3b909d4d313379e964bab3dce690df2c142d3ed55997d046e09443c108340c35"
++      "size": 3247,
++      "sha256": "185fd85dfc360fb6e1a0e88cc90bad16c8c841ec9c2deffee951477ef4dc6de9"
+     },
+     {
+       "path": "rea-analysis/map/console.html",
+-      "size": 6789,
+-      "sha256": "aa3b273ca82662f0194cb47948bab4482b3ea4b920cfe59f60a14bfc83e30a60"
++      "size": 6978,
++      "sha256": "d90831faf9c35ba791d3e88124f8061f5cb13b8351fe7ebe49a527585bc1e312"
+     },
+     {
+       "path": "rea-analysis/map/index.html",
+-      "size": 6789,
+-      "sha256": "aa3b273ca82662f0194cb47948bab4482b3ea4b920cfe59f60a14bfc83e30a60"
++      "size": 6978,
++      "sha256": "d90831faf9c35ba791d3e88124f8061f5cb13b8351fe7ebe49a527585bc1e312"
+     },
+     {
+       "path": "rea-analysis/map/map-config.json",
+@@ -2218,8 +2218,8 @@
+     },
+     {
+       "path": "rea-analysis/map/map.js",
+-      "size": 20401,
+-      "sha256": "f6998127dcfa06d9794f2177d7cca8a77c9b194d4d2ebed07d832f0a1f5b98d8"
++      "size": 20600,
++      "sha256": "6f9d7835f03899934f13e42155128b67188e00ef13d7c015010d143fd8654ae3"
+     },
+     {
+       "path": "rea-analysis/map/style.css",
+@@ -2228,8 +2228,8 @@
+     },
+     {
+       "path": "rea-analysis/map/track-routes.json",
+-      "size": 21073,
+-      "sha256": "cfd88a3f5fc9623c0fb6b8684b130aa401332f815b4b7dc52d86bfc8cdb71664"
++      "size": 23921,
++      "sha256": "f8b1330c030c0fb8f20033dc35b3ca8a2775be72bf8025620191f8ca809363e6"
+     },
+     {
+       "path": "rea-analysis/map/vendor/Leaflet-LICENSE.txt",
+@@ -6388,8 +6388,8 @@
+     },
+     {
+       "path": "rea-analysis/wuhan_map.py",
+-      "size": 18617,
+-      "sha256": "f531139def4470bed480899c3edda442b9989bdafc685a516b2878c1b680cb3a"
++      "size": 19180,
++      "sha256": "d4adcb37efe0c9f2612ef2e2b47e4d7491ba586b771a01e8bfa917eb79c5c99b"
+     },
+     {
+       "path": "依赖/Python313/DLLs/_asyncio.pyd",

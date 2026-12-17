@@ -1,0 +1,3 @@
+# The release mixes LF and CRLF. Preserve each hunk byte for byte.
+*.patch -text whitespace=cr-at-eol
+*.cmd text eol=crlf
