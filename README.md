@@ -38,6 +38,12 @@
 
 应用内“开始运动”和控制台中的轨迹控制分别操作。初始默认关闭功能测试模式。当前配置适配附带 APK；更换 APK 后需要重新验证。
 
+### 同济医学院操场（v2026.10.29 可选补丁）
+
+关闭控制台，把仓库中的 [patches 文件夹](patches) 复制到解压后的干净版目录，与 `启动.cmd` 同级。电脑上需有 Git for Windows。双击 `patches\tongji-track.cmd`，按 `1` 应用或按 `2` 撤销，完成后可运行 `校验文件.cmd`。安装过早期补丁的用户，请先用旧脚本撤销，再替换补丁文件夹。
+
+“地图定位”直接列出五个操场。点“同济医学院操场”可预览场地和跑道，点“将定位设到这里”确认。也可以在“运动设置”里一键切换。校区范围和足球场内场轮廓来自 OpenStreetMap，外围跑道根据卫星影像估绘。地图显示的约 414 米是参考线长度，实际圈长以现场为准。[校区](https://www.openstreetmap.org/way/132730573) · [内场](https://www.openstreetmap.org/way/772915884) · [影像](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer)
+
 ## 配置与故障记录
 
 机型库位于 `rea-analysis/mobile-profiles.json`，控制选项位于 `rea-analysis/control-options.json`，路线位于 `rea-analysis/map/track-routes.json`，初始设置位于 `rea-analysis/default-preferences.json`。本机实际设置保存在运行数据的 `control` 目录，修改初始设置不会覆盖已有本机设置。
